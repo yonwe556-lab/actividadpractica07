@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+main{
+    margin: 175px;
+}
+html{
+    height: 10vh;
+}
+body {
+
+background: linear-gradient(33deg, #594a0a 0.000%, #594a0a 14.286%, #9f5c0d calc(14.286% + 1px), #9f5c0d 28.571%, #e37612 calc(28.571% + 1px), #e37612 42.857%, #ff9618 calc(42.857% + 1px), #ff9618 57.143%, #ffbc1f calc(57.143% + 1px), #ffbc1f 71.429%, #ffe627 calc(71.429% + 1px), #ffe627 85.714%, #ffff2f calc(85.714% + 1px) 100.000%);
+}
+
+.tarjeta{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 20px;
+    text-align: center;
+}
+.tarjeta2{
+    display: flex;
+    width: 600px;
+    height: 200px;
+    background: white;
+    border-radius: 2px;
+    box-shadow: 1px 1px 4px 2px gray ;
+    text-align: center;
+}
+.header{
+    border-right: 1px solid gray;
+}
+
+.header, .descripcion{
+    padding: 20px;
+    text-align: center;
+}
+#tarjeta-imagen{
+    border-radius: 50%;
+    box-shadow: 0 0 0 8px gray;
+    margin: 20xp 30px;
+    height: 100px;
+    width: 100px;
+}
+.titulo{
+    color: navy;
+}
+.descripcion{
+    margin: 10px 20px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+}
+.iconos{
+    margin: 0 auto;
+    width: fit-content;
+    }
+#facebook, #instagram, #twitter{
+    width: 20px;
+    margin: 0 10px;
+    height: 20px;
+    color: blue
+    
+}
